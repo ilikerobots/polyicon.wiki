@@ -1,1 +1,2 @@
-Check out [README](https://github.com/ilikerobots/polyicon/blob/polymer-iconset/master/README.md)
+* [[Help]]
+* Project [README](https://github.com/ilikerobots/polyicon/blob/polymer-iconset/master/README.md)
