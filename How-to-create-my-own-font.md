@@ -1,6 +1,6 @@
 [back to help index](Help)
 
-If you wish to create font with your own artworks - you can use fontello to simplify process.The only thing you need to do - prepare images in SVG format. Please, read [[How to use custom images]] for details about importing.
+If you wish to create font with your own artworks - you can use FlutterIcon to simplify process.The only thing you need to do - prepare images in SVG format. Please, read [[How to use custom images]] for details about importing.
 
 The whole process is:
 
@@ -12,4 +12,4 @@ The whole process is:
 6. Go to `Settings > Advanced` menu and fill development info.
 7. Download your font.
 
-If you wish yout font to be included to fontello collection, read [[How to suggest font to fontello]].
+If you wish your font to be included to FlutterIcon collection, read [[How to suggest font to FlutterIcon]].
