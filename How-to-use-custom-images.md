@@ -1,6 +1,6 @@
 [back to help index](Help)
 
-If you need something special, that not exists in embedded collections, you can import custom images into fontello. We currently support 2 vector formats:
+If you need something special, that not exists in embedded collections, you can import custom images into FlutterIcon. We currently support 2 vector formats:
 
 1. SVG fonts.
 2. SVG images.
@@ -14,7 +14,7 @@ If your font is in TTF / OTF / WOFF format, use [FontForge](http://fontforge.org
 
 1. Open your font via `File > Open` menu.
 2. Then, in `File > Create fonts...` menu select `SVG` format and save file.
-3. Drag and drop SVG file to fontello page.
+3. Drag and drop SVG file to FlutterIcon page.
 
 
 ## Importing SVG images
@@ -24,7 +24,7 @@ You should understand that font formats do not support all of the features that 
 Here are our recommendations:
 
 1. Remove all fills and colors. You can probably leave black fills. In fonts, fill is defined by contour direction.  Make sure that you don't have any complex rules like `evenodd` fills.
-2. Remove all FAT line attributes. This is not supported by Fontello. In fonts, fat lines are drown by 2 nested contours.
+2. Remove all FAT line attributes. This is not supported by FFlutterIcon. In fonts, fat lines are drown by 2 nested contours.
 3. Join all contours to a single outline. This is the last and the most important step. Usually editors automatically set the correct contour direction depending on nesting and black fills.
 
 ## Online solution
@@ -60,10 +60,10 @@ Once you have a single compound path you'll do a "File > Save As", select SVG fr
 
 (Note2: Illustrator seem to have some problems with the artboard size and Save As... SVG. The solution : create a new perfect square document about 500px, copy and past your artwork, save in SVG. And now, each time you open an SVG file, **the artboard keep the latest artboard dimension.** You could center correctly your artwork in this artboard, and save again )
 
-One trick that may work is to include a rectangle of size 1000x1000 in the Illustrator document, locked with no fill or stroke colour. This will be exported in the SVG, enforcing a minimum size. However, as it's a `rect` rather than a `path`, Fontello will ignore it with a warning message, "Skipped tags and attributes: rect".
+One trick that may work is to include a rectangle of size 1000x1000 in the Illustrator document, locked with no fill or stroke colour. This will be exported in the SVG, enforcing a minimum size. However, as it's a `rect` rather than a `path`, FlutterIcon will ignore it with a warning message, "Skipped tags and attributes: rect".
 
 ## Drawing image from scratch
 
-1. We recommend to set height to 1000px and crop width to visible part. Though, fontello automatically rescale image from any size, we don't recommend use very small dimensions, because that can affect precision.
-2. Usually, image should be aligned  text baseline, or text middle line. By default, fontello set baseline to 15% from bottom (you can change this). So, if you need to allign you icon by baseline - set it's bottom to 15% from paper bottom. And if you wish to align it by middle line - just center it visually on paper.
+1. We recommend to set height to 1000px and crop width to visible part. Though, FlutterIcon automatically rescale image from any size, we don't recommend use very small dimensions, because that can affect precision.
+2. Usually, image should be aligned  text baseline, or text middle line. By default, FLutterIcon set baseline to 15% from bottom (you can change this). So, if you need to allign you icon by baseline - set it's bottom to 15% from paper bottom. And if you wish to align it by middle line - just center it visually on paper.
 3. If you wish to show image in small size, try to draw it "pixel perfect". Here is [wonderful article](https://github.com/blog/1135-the-making-of-octicons) about.
