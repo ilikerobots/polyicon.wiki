@@ -2,7 +2,7 @@
 
 ## What is FlutterIcon
 
-[FlutterIcon](http://fluttericont.com) is a tool to quickly pack vector images into ttf icon fonts for use with Flutter applications. It builds everything necessary to include icon sets Flutter app. Also, FlutterIcon has a big built-in collection of open source artworks.
+[FlutterIcon](http://fluttericon.com) is a tool to quickly pack vector images into ttf icon fonts for use with Flutter applications. It builds everything necessary to include icon sets Flutter app. Also, FlutterIcon has a big built-in collection of open source artworks.
 
 If you like stories, here is an [article on CSS Tricks](http://css-tricks.com/fontello-past-future-icon-font-service/) about how fontello was created.
 
